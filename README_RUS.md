@@ -31,7 +31,7 @@
 
 
 ## Структура проекта
-
+```
 app/src/
 ├── main/                                              # Исходный код приложения (Kotlin)
 │   ├── AndroidManifest.xml                            # Манифест приложения
@@ -52,7 +52,7 @@ app/src/
         ├── IntentTest.java                            # Тест навигации между Activity
         ├── ToolbarTest.java                           # Тест Overflow-меню в Toolbar
         └── TransitionTest.java                        # Тест переходов между Fragment
-
+```
 
 ## О тестируемом приложении
 
