@@ -144,7 +144,7 @@ app/src/
 # Запуск конкретного тестового класса
 ./gradlew connectedAndroidTest \
   -Pandroid.testInstrumentationRunnerArguments.class=com.example.espressoappformentoring.ToastTest
-
+```
 ## Результаты
 Отчёты о выполнении тестов сохраняются в:
 app/build/reports/androidTests/connected/
