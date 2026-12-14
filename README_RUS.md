@@ -33,25 +33,25 @@
 ## Структура проекта
 
 app/src/
-├── main/ # Исходный код приложения (Kotlin)
-│ ├── AndroidManifest.xml # Манифест приложения
-│ ├── java/com/example/espressoappformentoring/
-│ │ ├── MainActivity.kt # Главная Activity с Toolbar, FAB, Navigation
-│ │ ├── SecondActivity.kt # Вторая Activity (открывается по Intent)
-│ │ ├── FirstFragment.kt # Первый Fragment (стартовый экран навигации)
-│ │ └── SecondFragment.kt # Второй Fragment (переход по Navigation)
-│ └── res/
-│ ├── layout/ # XML-разметки экранов
-│ ├── menu/ # Меню Toolbar (menu_main.xml)
-│ └── navigation/ # Graph навигации между Fragment
+├── main/                                              # Исходный код приложения (Kotlin)
+│   ├── AndroidManifest.xml                            # Манифест приложения
+│   ├── java/com/example/espressoappformentoring/
+│   │   ├── MainActivity.kt                            # Главная Activity с Toolbar, FAB, Navigation
+│   │   ├── SecondActivity.kt                          # Вторая Activity (открывается по Intent)
+│   │   ├── FirstFragment.kt                           # Первый Fragment (стартовый экран навигации)
+│   │   └── SecondFragment.kt                          # Второй Fragment (переход по Navigation)
+│   └── res/
+│       ├── layout/                                    # XML-разметки экранов
+│       ├── menu/                                      # Меню Toolbar (menu_main.xml)
+│       └── navigation/                                # Graph навигации между Fragment
 │
-└── androidTest/ # Инструментальные UI-тесты (Java)
-└── java/com/example/espressoappformentoring/
-├── ExampleInstrumentedTest.java # Тест ввода текста и смены ориентации
-├── ToastTest.java # Тест Snackbar-сообщения
-├── IntentTest.java # Тест навигации между Activity
-├── ToolbarTest.java # Тест Overflow-меню в Toolbar
-└── TransitionTest.java # Тест переходов между Fragment
+└── androidTest/                                       # Инструментальные UI-тесты (Java)
+    └── java/com/example/espressoappformentoring/
+        ├── ExampleInstrumentedTest.java               # Тест ввода текста и смены ориентации
+        ├── ToastTest.java                             # Тест Snackbar-сообщения
+        ├── IntentTest.java                            # Тест навигации между Activity
+        ├── ToolbarTest.java                           # Тест Overflow-меню в Toolbar
+        └── TransitionTest.java                        # Тест переходов между Fragment
 
 
 ## О тестируемом приложении
